@@ -135,7 +135,7 @@ const TeacherMain = () => {
               </div>
               <div style={{ overflowY: 'auto', flex: 1, paddingRight: 5 }}>
                 {responses.map(r => (
-                  <div key={r.id} style={{ background: '#f8f9fa', padding: 12, borderRadius: 8, marginBottom: 10, border: '1px solid #eee', fontSize: 14 }}>
+                  <div key={r.id} style={{ background: '#f8f9fa', padding: 12, borderRadius: 8, marginBottom: 10, border: '1px solid #eee', fontSize: 14, color: '#333' }}>
                     <strong>{r.name}</strong>: {r.answer}
                   </div>
                 ))}
